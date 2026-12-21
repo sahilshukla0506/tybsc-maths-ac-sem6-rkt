@@ -1,0 +1,11 @@
+# Java compiled bytecode
+*.class
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# OS metadata
+.DS_Store
